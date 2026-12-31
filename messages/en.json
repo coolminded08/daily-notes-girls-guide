@@ -1,0 +1,115 @@
+{
+  "app": {
+    "neutralName": "Daily Notes",
+    "skipToContent": "Skip to main content",
+    "quickExit": "Quick Exit",
+    "quickExitAria": "Leave this page immediately",
+    "quickExitDisclaimer": "Quick Exit replaces this page with a neutral site, but it does not erase your browser history, router logs, or screenshots.",
+    "helpNowShort": "Help Now",
+    "unverifiedLocaleNotice": "Translations for this language are awaiting human review. Safety and legal text is shown in English until verified."
+  },
+  "nav": {
+    "home": "Home",
+    "helpNow": "Help Now",
+    "tools": "Tools",
+    "services": "Local Help",
+    "learn": "Learn",
+    "safety": "Phone Safety",
+    "privacy": "Privacy"
+  },
+  "serviceHours": {
+    "unconfigured": "Live staff reading is not active yet. In an emergency, call 112, 181, or 1098 right now.",
+    "noReplyPromise": "Do not wait for a reply if you are in danger."
+  },
+  "home": {
+    "eyebrow": "Private, calm support",
+    "title": "You are not alone. Help is free and confidential.",
+    "subtitle": "Find emergency numbers, safety tips for shared phones, and clear health & rights information — with no account required.",
+    "primaryCta": "Get Help Now",
+    "secondaryCta": "Phone Safety Tips",
+    "quickLinksHeading": "Where would you like to start?",
+    "cardHelpTitle": "Emergency Helplines",
+    "cardHelpDesc": "24×7 toll-free numbers for immediate danger, safety, child support, online abuse, and mental health.",
+    "cardSafetyTitle": "Using a Shared Phone Safely",
+    "cardSafetyDesc": "How Quick Exit works, clearing browser history, and keeping your privacy on a family device.",
+    "cardPrivacyTitle": "Your Privacy & Limits",
+    "cardPrivacyDesc": "What we store, what we never store, and plain-language notes on legal reporting requirements.",
+    "cardAskTitle": "Ask Privately",
+    "cardAskDesc": "Send an encrypted doctor question or anonymous safety case and check replies with a one-time code.",
+    "cardToolsTitle": "Private Health & Safety Tools",
+    "cardToolsDesc": "Local-only period tracker, pain diary, anaemia check, and 'Is This Abuse?' check — zero network tracking."
+  },
+  "helplines": {
+    "heading": "24×7 Free Emergency Helplines",
+    "subheading": "Tap any number below to call directly from your phone. These pages are never rate-limited.",
+    "callAction": "Call",
+    "alwaysOpen": "24×7 · Free",
+    "items": {
+      "emergency_112": {
+        "title": "National Emergency",
+        "description": "Police, ambulance, or fire — for immediate physical danger."
+      },
+      "women_181": {
+        "title": "Women Helpline",
+        "description": "24×7 support, rescue, and referral for women and girls facing violence or distress."
+      },
+      "childline_1098": {
+        "title": "CHILDLINE (Under 18)",
+        "description": "Emergency help, protection, and counselling for anyone under 18 years old."
+      },
+      "cyber_1930": {
+        "title": "Cyber Crime Helpline",
+        "description": "Report online harassment, blackmail, impersonation, or financial fraud."
+      },
+      "telemanas_14416": {
+        "title": "Tele-MANAS Mental Health",
+        "description": "Free, confidential mental health counselling and emotional support."
+      }
+    }
+  },
+  "helpNowPage": {
+    "title": "Help Now",
+    "lead": "If you are in immediate danger right now, call 112 first or move to a safe place where you can speak.",
+    "stepsHeading": "If it is unsafe to call right now",
+    "step1": "Use a friend's, teacher's, or neighbour's phone if yours is being monitored.",
+    "step2": "Tap Quick Exit at the top of any screen to leave immediately.",
+    "step3": "If you can, move to a room with a door or a public place before calling.",
+    "legalPlaceholder": "[PLACEHOLDER — LEGAL APPROVAL REQUIRED] Plain-language guidance on mandatory reporting (POCSO Act, 2012) and DPDP rules is pending review by qualified Indian legal counsel."
+  },
+  "safetyPage": {
+    "title": "Phone & Device Safety",
+    "lead": "If someone else checks your phone, a few small habits can help keep your visits private.",
+    "quickExitHeading": "What Quick Exit does — and cannot do",
+    "quickExitBody": "Tapping Quick Exit immediately replaces the current page with a neutral website using location.replace(). It prevents the Back button from returning here directly.",
+    "quickExitLimit": "Important limit: Quick Exit cannot erase your full browser history, Wi-Fi/router logs, mobile network logs, or screenshots taken on the device.",
+    "historyHeading": "Clearing your browser history",
+    "history1": "In Chrome or most Android browsers, open the menu (⋮) → History → Delete browsing data.",
+    "history2": "Using an Incognito / Private tab reduces saved history while browsing, though network logs may still exist.",
+    "history3": "Remember to close the tab completely after you finish.",
+    "callsHeading": "After calling a helpline",
+    "callsBody": "Helpline numbers appear in your phone's Recent Calls log. If it is safe to do so, delete the individual call entry after your call ends."
+  },
+  "privacyPage": {
+    "title": "Privacy & Data Limits",
+    "lead": "We collect the absolute minimum data needed to help you safely. You never need to create an account to read help guides or view helplines.",
+    "neverHeading": "What we never do",
+    "never1": "No ads, no analytics trackers, and no third-party font or script CDNs.",
+    "never2": "No location tracking, no microphone or camera access.",
+    "never3": "Never store raw IP addresses or sensitive answers in browser localStorage.",
+    "never4": "Abuse-check answers will never be stored, even encrypted.",
+    "limitsHeading": "Important legal notice",
+    "legalPlaceholder": "[PLACEHOLDER — LEGAL APPROVAL REQUIRED] Final privacy notice, child-consent exemptions (DPDP Act 2023), retention periods, and POCSO mandatory reporting wording require sign-off from qualified legal counsel before public launch."
+  },
+  "states": {
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorBody": "We could not load this page right now. If you need urgent help, call 112, 181, or 1098 directly.",
+    "retry": "Try again",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or may have moved.",
+    "backHome": "Go to Home"
+  },
+  "footer": {
+    "neutralNote": "Daily Notes · Development preview with placeholder legal copy."
+  }
+}

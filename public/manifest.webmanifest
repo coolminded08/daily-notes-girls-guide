@@ -1,0 +1,9 @@
+{
+  "name": "Daily Notes",
+  "short_name": "Daily Notes",
+  "description": "Personal notes and reference guide.",
+  "start_url": "/en",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#115e59"
+}
